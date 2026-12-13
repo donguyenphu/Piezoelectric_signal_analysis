@@ -9,17 +9,17 @@ On the first version, we decided to use Bridge Rectifier Circuit to convert from
 Here is our wiring of the circuit with Ultrasonic Sensor HC-SR04 for testing the extraction through ESP32's COM8 Port
 
 <div style="display: flex; gap: 8px;">
-    <div style="flex: 1;">
+    <div style="flex: 1; width = 50%;">
         <img src="../src/testing files/images/bridge_rectifier_V1.jpg"
              style="width: 100%; height: auto; aspect-ratio: 16/9; object-fit: cover;">
     </div>
-    <div style="flex: 1;">
+    <div style="flex: 1; width = 50%;">
         <img src="../src/testing files/images/full_wiring_V1.jpg"
              style="width: 100%; height: auto; aspect-ratio: 16/9; object-fit: cover;">
     </div>
 </div>
 
-You can view the `test_data_extraction.ino` file of the sensor collecting the information by time in:
+View the `test_data_extraction.ino` file of the sensor collecting the information by time in:
 ```
 src/
 └── testing files/
@@ -27,12 +27,22 @@ src/
         └──test_data_extraction.ino
 ```
 
-You can view the `log_serial_practice.py` getting the information through the COM Port in:
+View the `log_serial_practice.py` getting the information through the COM Port in:
 ```
 src/
 └── testing files/
     └── test data extraction files/
         └──log_serial_practice.py
 ```
+
+However, because the capacitor in the bridge rectifier circuit, which was used to filter electrical noise from the sensor, takes a considerable amount of electricity. Therefore, we decided to reject the first idea.
+
+## 2. Oscilloscope Data Acquisition via LAN Interface
+
+On the second version, we decided to switch to an oscilloscope for a direct measurement. Our used oscilloscope is DSO7034A. [View the product page and specifications in here](https://www.keysight.com/us/en/product/DSO7034A/oscilloscope-350-mhz-4-analog-channels.html?utm_source=chatgpt.com)
+
+For connecting the laptop with the oscilloscope to acquire the data, we use PyVISA to connect and open using the IP address of the oscilloscope, then execute queries to get types of voltage value using Standard Commands for Programmable Instruments (SCPI). View more the usage of PyVISA in [here](https://pyvisa.readthedocs.io/en/latest/api/resources.html?utm_source=chatgpt.com) and SCPI in [here](https://assets.tequipment.net/assets/1/26/Documents/7000Series_progreference.pdf)
+
+
 
 
