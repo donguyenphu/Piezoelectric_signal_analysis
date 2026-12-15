@@ -1,22 +1,16 @@
 import pyvisa
 
-
-# Detecting VISA resources
-# rm = pyvisa.ResourceManager()
-
-# print("VISA resource:")
-# for resource in rm.list_resources():
-#     print(" ", resource)
-
-# rm.close()
-
 # CONFIGURATION
 
 SCOPE_IP = "169.254.254.254"
 
-RESOURCE = f"TCPIP0::{SCOPE_IP}::inst0::INSTR"
+"""
+    2 main types of resource:
+    - Using the Oscilloscope's host name: RESOURCE = TCPIP0::a-d7034a-260112::INSTR
+    - Using the Oscilloscope's IP Address: RESOURCE = TCPIP0::{SCOPE_IP}::inst0::INSTR
+"""
 
-# RESOURCE = "TCPIP0::a-d7034a-260112::INSTR"
+RESOURCE = f"TCPIP0::{SCOPE_IP}::inst0::INSTR"
 
 # CONNECT
 

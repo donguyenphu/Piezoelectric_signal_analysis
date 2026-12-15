@@ -206,7 +206,7 @@ try:
         ax.relim()
         fig.canvas.draw_idle()
         fig.canvas.flush_events()
-        plt.pause(float.fromhex('0x0.0000000000001p-1022'))
+        plt.pause(float.fromhex('0x0.0000000000001p-1022')) # smallest positive representable subnormal number - nearly continuously acquiring data
 
     folder_name = sys.argv[1]
 
