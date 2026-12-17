@@ -22,4 +22,4 @@ docs/
 
 <strong>Institution:</strong> Bucknell University, College of Engineering
 
-<strong>Research team:</strong> Khanh Nguyen, Michael Do, Tom Nguyen, Thanh Nguyen
+<strong>Research team:</strong> [Khanh Nguyen](https://www.linkedin.com/in/khanh-nguyen-bucknell/), [Michael Do](https://www.linkedin.com/in/michaeldo/), [Tom Nguyen](https://www.linkedin.com/in/nguyen1kkg/), [Thanh Nguyen](https://www.linkedin.com/in/thanh-nguyen-mech/)
