@@ -12,11 +12,11 @@ Here is our wiring of the circuit with Ultrasonic Sensor HC-SR04 for testing the
 
 <div style="display: flex; gap: 8px;">
     <div style="flex: 1; width = 50%;">
-        <img src="../src/testing files/multimedia/images/bridge_rectifier_V1.jpg"
+        <img src="src/testing files/multimedia/images/bridge_rectifier_V1.jpg"
              style="width: 100%; height: auto; aspect-ratio: 16/9; object-fit: cover;">
     </div>
     <div style="flex: 1; width = 50%;">
-        <img src="../src/testing files/multimedia/images/full_wiring_V1.jpg"
+        <img src="src/testing files/multimedia/images/full_wiring_V1.jpg"
              style="width: 100%; height: auto; aspect-ratio: 16/9; object-fit: cover;">
     </div>
 </div>
