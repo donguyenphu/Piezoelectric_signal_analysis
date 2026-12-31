@@ -4,22 +4,16 @@
 
 On the first version, we decided to use Bridge Rectifier Circuit to convert from AC, which is the voltage output of the Piezoelectric Sensor by flipping the negative half of the AC waveform so the output always maintains the same polarity. Below is the wiring diagram of a bridge rectifier circuit:
 
-<div style="text-align: center;">
-    <img src = "../src/testing files/multimedia/images/bridge_rectifier_online.jpg" width = "50%">
-</div>
+<p align="center">
+  <img src="../src/testing files/multimedia/images/bridge_rectifier_online.jpg" width="50%">
+</p>
 
 Here is our wiring of the circuit with Ultrasonic Sensor HC-SR04 for testing the extraction through ESP32's COM8 Port
 
-<div>
-    <div style="flex: 1; width = 50%;">
-        <img src="../src/testing files/multimedia/images/bridge_rectifier_V1.jpg"
-             style="width: 50%; height: auto; aspect-ratio: 16/9; object-fit: cover;">
-    </div>
-    <div style="flex: 1; width = 50%;">
-        <img src="../src/testing files/multimedia/images/full_wiring_V1.jpg"
-             style="width: 50%; height: auto; aspect-ratio: 16/9; object-fit: cover;">
-    </div>
-</div>
+<p align="center">
+  <img src="../src/testing files/multimedia/images/bridge_rectifier_V1.jpg" width="48%">
+  <img src="../src/testing files/multimedia/images/full_wiring_V1.jpg" width="48%">
+</p>
 
 View the `test_data_extraction.ino` file of the sensor collecting the information by time in:
 ```
@@ -77,15 +71,9 @@ src/
 
 Take a look at a short video illustrating the process of the Oscilloscope sending waveform to the laptop to extract the data
 
-<div style="text-align: center;">
+<div align="center">
     <video width="540" height="540" controls>
         <source src="../src/testing files/multimedia/videos/automatic_data_acquisition.mp4" type="video/mp4">
         Your browser does not support the video tag.
     </video>
 </div>
-
-
-
-
-
-
