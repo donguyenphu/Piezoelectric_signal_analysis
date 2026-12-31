@@ -10,9 +10,9 @@ On the first version, we decided to use Bridge Rectifier Circuit to convert from
 
 Here is our wiring of the circuit with Ultrasonic Sensor HC-SR04 for testing the extraction through ESP32's COM8 Port
 
-<p align="center">
-  <img src="../src/testing files/multimedia/images/bridge_rectifier_v1.jpg" width="48%">
-  <img src="../src/testing files/multimedia/images/full_wiring_v1.jpg" width="48%">
+<p align="center" style="display: block;">
+  <img src="../src/testing files/multimedia/images/bridge_rectifier_v1.jpg" style="display: block; width: 60%; margin: 10px auto;">
+  <img src="../src/testing files/multimedia/images/full_wiring_v1.jpg" style="display: block; width: 60%; margin: 10px auto;">
 </p>
 
 View the `test_data_extraction.ino` file of the sensor collecting the information by time in:
