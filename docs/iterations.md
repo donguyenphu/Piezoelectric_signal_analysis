@@ -10,14 +10,14 @@ On the first version, we decided to use Bridge Rectifier Circuit to convert from
 
 Here is our wiring of the circuit with Ultrasonic Sensor HC-SR04 for testing the extraction through ESP32's COM8 Port
 
-<div style="display: flex; gap: 8px;">
+<div>
     <div style="flex: 1; width = 50%;">
         <img src="../src/testing files/multimedia/images/bridge_rectifier_V1.jpg"
-             style="width: 100%; height: auto; aspect-ratio: 16/9; object-fit: cover;">
+             style="width: 50%; height: auto; aspect-ratio: 16/9; object-fit: cover;">
     </div>
     <div style="flex: 1; width = 50%;">
         <img src="../src/testing files/multimedia/images/full_wiring_V1.jpg"
-             style="width: 100%; height: auto; aspect-ratio: 16/9; object-fit: cover;">
+             style="width: 50%; height: auto; aspect-ratio: 16/9; object-fit: cover;">
     </div>
 </div>
 
@@ -37,11 +37,11 @@ src/
         └──log_serial_practice.py
 ```
 
-However, because the capacitor in the bridge rectifier circuit, which was used to filter electrical noise from the sensor, takes a considerable amount of electricity. Therefore, we decided to reject the first idea.
+However, because the capacitor in the bridge rectifier circuit, which was used to filter electrical noise from the sensor, takes a considerable amount of electricity. Moreover, our DAQ method did not have a noise filtering, which is difficult for us to get the true voltage value from the sensor. Therefore, we decided to switch to a new idea.
 
 ## 2. Oscilloscope Data Acquisition via LAN Interface
 
-On the second version, we decided to switch to an oscilloscope for a direct measurement. Our used oscilloscope is DSO7034A. [View the product page and specifications in here](https://www.keysight.com/us/en/product/DSO7034A/oscilloscope-350-mhz-4-analog-channels.html?utm_source=chatgpt.com)
+On the second version, we decided to switch to an oscilloscope for a direct measurement. Our used oscilloscope is DSO7034A. Luckily, this oscilloscope has a built-in filter and can minimize the electrical load. [View the product page and specifications in here](https://www.keysight.com/us/en/product/DSO7034A/oscilloscope-350-mhz-4-analog-channels.html?utm_source=chatgpt.com)
 
 For connecting the laptop with the oscilloscope to acquire the data, we use an Ethernet cable and PyVISA to connect and open using the IP address of the oscilloscope, then execute queries to get types of voltage value using Standard Commands for Programmable Instruments (SCPI). View more the usage of PyVISA in [here](https://pyvisa.readthedocs.io/en/latest/api/resources.html?utm_source=chatgpt.com) and SCPI in [here](https://assets.tequipment.net/assets/1/26/Documents/7000Series_progreference.pdf)
 
